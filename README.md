@@ -54,7 +54,7 @@
 </div>
 
 <!-- OSS:START -->
-- [fix(app): honor quit/cancel keybinds](https://github.com/floatpane/matcha/pull/1771) in **floatpane/matcha** ★1,286
+- [fix(app): honor quit/cancel keybinds](https://github.com/floatpane/matcha/pull/1771) in **floatpane/matcha** ★1,289
 - [fix: Classify shared drive guard routes by pattern](https://github.com/linagora/cozy-stack/pull/5199) in **linagora/cozy-stack** ★1,267
 - [fix(web): pause a toast's timeout while it is hovered or focused](https://github.com/agent-of-empires/agent-of-empires/pull/5530) in **agent-of-empires/agent-of-empires** ★5,513
 - [fix(sharing): Keep the parent when trimming a revisions tree past MaxDepth](https://github.com/linagora/cozy-stack/pull/5177) in **linagora/cozy-stack** ★1,267
